@@ -3,14 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#122643">
-  <meta name="description" content="Dad & Darling Fashions — personalized apparel, branded merchandise and corporate gift collections.">
-  <title>Dad & Darling — Custom Merchandise Studio</title>
+  <title>Dad & Darling | Custom Merchandise Studio</title>
+  <meta name="claude:search" content="Storefront website for Dad & Darling, a custom merchandise studio. Visitors type a brand name to see it printed on a 3D set of products, change the colour, browse apparel, bags, drinkware and gifts, and build a quote request.">
+  <meta name="theme-color" content="#132747">
+  <meta name="description" content="Dad & Darling Fashions: personalized apparel, branded merchandise and corporate gift collections.">
   <link rel="icon" href="assets/merch-mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
+  <script src="art.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
+  <a class="skip" href="#catalog">Skip to products</a>
   <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <symbol id="i-mark" viewBox="0 0 48 48"><path d="M5 7h11c10 0 16 7 16 17S26 41 16 41H5V7Zm12 34L36 7h2c5 0 7 3 7 8v15c0 7-3 11-10 11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-right" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
@@ -26,25 +29,26 @@
     <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></symbol>
     <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
     <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10-6.5-10-6.5Z"/></symbol>
   </svg>
-  <div class="announcement"><span class="announcement-dot"></span> Custom branding for businesses, events & gifting <span class="announcement-dot"></span></div>
-  <header class="site-header">
+  <header class="site-header" id="site-header">
     <div class="header-inner">
-      <button class="icon-button menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false"><svg class="icon"><use href="#i-menu"/></svg></button>
+      <button class="icon-button menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
       <a href="#top" class="brand" aria-label="Dad and Darling home">
-        <span class="brand-symbol"><svg><use href="#i-mark"/></svg></span>
-        <span class="brand-name"><strong>Dad & Darling</strong><small>FASHIONS · MERCH STUDIO</small></span>
+        <span class="brand-symbol"><svg aria-hidden="true"><use href="#i-mark"/></svg></span>
+        <span class="brand-name"><strong>Dad & Darling</strong><small>Fashions and merch studio</small></span>
       </a>
       <nav class="main-nav" aria-label="Main navigation">
-        <a class="active" href="#catalog">Products</a>
+        <a href="#catalog">Products</a>
         <a href="#catalog" data-category="Gift sets">Gift sets</a>
         <a href="#gallery">Branding gallery</a>
         <a href="#process">How it works</a>
       </nav>
       <div class="header-actions">
-        <button class="icon-button search-toggle" data-open="search" aria-label="Search products"><svg class="icon"><use href="#i-search"/></svg></button>
-        <button class="icon-button quote-bag" data-open="quote" aria-label="Quote bag"><svg class="icon"><use href="#i-bag"/></svg><span id="quote-count">0</span></button>
-        <button class="header-cta" data-open="quote">Get a quote <svg class="icon"><use href="#i-up"/></svg></button>
+        <button class="icon-button" data-open="search" aria-label="Search products"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></button>
+        <button class="icon-button quote-bag" data-open="quote" aria-label="Quote bag"><svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg><span id="quote-count">0</span></button>
+        <button class="header-cta" data-open="quote">Get a quote</button>
       </div>
     </div>
     <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
@@ -53,61 +57,72 @@
   </header>
   <main id="top">
     <section class="hero" aria-label="Custom merchandise studio">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="line"></span> CUSTOM MERCHANDISE STUDIO</div>
-        <h1>Your brand,<br><em>beautifully made.</em></h1>
-        <p>Personalized apparel, branded accessories and curated gift sets for businesses and special occasions.</p>
-        <div class="hero-actions">
-          <a class="gold-button" href="#catalog">Explore products <svg class="icon"><use href="#i-right"/></svg></a>
-          <button class="ghost-button" data-open="quote">Build a quote <svg class="icon"><use href="#i-up"/></svg></button>
-        </div>
-      </div>
-      <div class="hero-stage">
-        <div class="stage-rings" aria-hidden="true"></div>
-        <div class="stage-photo stage-main"><img id="stage-main" src="assets/projects/coastal-kit.webp" alt="Coastal Leads branded tote, drinkware and stationery collection"></div>
-        <div class="stage-photo stage-secondary"><img id="stage-secondary" src="assets/projects/travel-kit.webp" alt="Al Thuraia branded apparel and accessories collection"></div>
-        <div class="stage-bottom">
-          <span class="stage-label"><svg class="icon"><use href="#i-spark"/></svg> BRANDING GALLERY</span>
-          <div class="stage-controls">
-            <span id="stage-index">01 / 03</span>
-            <button class="stage-arrow" id="stage-prev" aria-label="Previous featured projects"><svg class="icon"><use href="#i-left"/></svg></button>
-            <button class="stage-arrow" id="stage-next" aria-label="Next featured projects"><svg class="icon"><use href="#i-right"/></svg></button>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <h1><span>Your brand,</span> <span>beautifully</span> <span>made.</span></h1>
+          <p>Personalized apparel, branded accessories and curated gift sets for businesses and special occasions.</p>
+          <div class="hero-actions">
+            <a class="button solid" href="#catalog">Explore products</a>
+            <button class="button line" data-open="quote">Build a quote</button>
           </div>
         </div>
+        <div class="stage" id="stage"><img class="stage-still" src="assets/hero-still.webp" width="1200" height="1020" alt="Tote bag, bottle, mug, notebook and gift box printed with a brand name"><div class="spot" id="spot" aria-hidden="true"></div></div>
+        <form class="studio" id="studio" aria-label="Preview your brand on the products">
+          <label for="brand-input">See your name on it</label>
+          <input id="brand-input" type="text" maxlength="22" autocomplete="off" spellcheck="false" placeholder="Type your brand name">
+          <div class="studio-colors" id="stage-colors" role="group" aria-label="Product color"></div>
+          <button class="icon-button" type="button" id="stage-pause" aria-label="Pause animation" hidden><svg class="icon" aria-hidden="true"><use href="#i-pause"/></svg></button>
+        </form>
       </div>
     </section>
-    <div class="benefits" aria-label="Studio services">
-      <div class="benefit"><span class="benefit-icon"><svg class="icon"><use href="#i-tag"/></svg></span><span><strong>Logo personalization</strong><small>Make every item yours</small></span></div>
-      <div class="benefit"><span class="benefit-icon"><svg class="icon"><use href="#i-box"/></svg></span><span><strong>Bulk order support</strong><small>For teams and events</small></span></div>
-      <div class="benefit"><span class="benefit-icon"><svg class="icon"><use href="#i-gift"/></svg></span><span><strong>Curated gifting</strong><small>Thoughtful branded sets</small></span></div>
-    </div>
-    <section class="catalog section-wrap" id="catalog">
+
+    <section class="catalog wrap" id="catalog">
       <div class="section-head">
-        <div><div class="eyebrow light-eyebrow"><span class="line"></span> THE COLLECTION</div><h2>Shop merchandise<span>.</span></h2><p>Choose a product to personalize with your brand.</p></div>
+        <div><h2>Shop merchandise</h2><p>Pick a color on any product, then add it to your quote with your brand.</p></div>
         <div class="filters" id="filters" role="group" aria-label="Product categories"></div>
       </div>
       <div class="product-grid" id="product-grid"></div>
-      <div class="catalog-bottom"><button class="outline-button" id="show-more">View all products <svg class="icon"><use href="#i-right"/></svg></button></div>
+      <div class="catalog-bottom"><button class="button outline" id="show-more">View all products</button></div>
     </section>
-    <section class="gallery section-wrap" id="gallery">
-      <div class="section-head gallery-head">
-        <div><div class="eyebrow light-eyebrow"><span class="line"></span> BRANDING GALLERY</div><h2>Ideas in action<span>.</span></h2><p>Explore the possibilities across apparel, accessories and gift collections.</p></div>
-        <button class="outline-button" id="gallery-more">View all projects <svg class="icon"><use href="#i-right"/></svg></button>
+
+    <section class="gallery" id="gallery">
+      <div class="section-head wrap">
+        <div><h2>Ideas in action</h2><p>Apparel, accessories and gift collections, shown as complete sets.</p></div>
+        <div class="gallery-controls">
+          <button class="round" id="gallery-prev" aria-label="Previous projects"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg></button>
+          <button class="round" id="gallery-next" aria-label="Next projects"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+        </div>
       </div>
-      <div class="project-grid" id="project-grid"></div>
+      <div class="project-rail" id="project-rail" tabindex="0" role="group" aria-label="Branding projects, scrolls sideways"></div>
     </section>
-    <section class="process section-wrap" id="process">
-      <div class="section-head"><div><div class="eyebrow"><span class="line"></span> THE PROCESS</div><h2>How it works<span>.</span></h2></div></div>
-      <div class="steps">
-        <div class="step"><span>01</span><h3>Choose your products</h3><p>Browse the collection and select the items you want to customize.</p></div>
-        <div class="step"><span>02</span><h3>Add your details</h3><p>Choose colors, quantities and the branding you have in mind.</p></div>
-        <div class="step"><span>03</span><h3>Prepare your quote</h3><p>Download your request with all the details ready to share with your supplier.</p></div>
+
+    <section class="process" id="process">
+      <div class="wrap">
+        <h2>How it works</h2>
+        <div class="steps" id="steps">
+          <svg class="thread" viewBox="0 0 1200 170" preserveAspectRatio="none" aria-hidden="true">
+            <defs><mask id="sewn" maskUnits="userSpaceOnUse" x="-20" y="-20" width="1240" height="210"><path class="thread-draw" pathLength="1" d="M0 96C90 20 150 150 230 84S390 30 470 92s150 60 230-6 160-52 240 8 160 50 260-28" fill="none" stroke="#fff" stroke-width="16"/></mask></defs>
+            <path mask="url(#sewn)" d="M0 96C90 20 150 150 230 84S390 30 470 92s150 60 230-6 160-52 240 8 160 50 260-28" fill="none" stroke="currentColor" stroke-width="4" stroke-dasharray="17 11" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+          </svg>
+          <ol>
+            <li><h3>Choose your products</h3><p>Browse the collection and select the items you want to customize.</p></li>
+            <li><h3>Add your details</h3><p>Choose colors, quantities and the branding you have in mind.</p></li>
+            <li><h3>Prepare your quote</h3><p>Save your request with all the details ready to share with your supplier.</p></li>
+          </ol>
+        </div>
+        <button class="button solid" data-open="quote">Build a quote</button>
       </div>
-      <button class="gold-button" data-open="quote">Build a quote <svg class="icon"><use href="#i-right"/></svg></button>
     </section>
   </main>
-  <footer class="footer"><a class="brand" href="#top"><span class="brand-symbol"><svg><use href="#i-mark"/></svg></span><span class="brand-name"><strong>Dad & Darling</strong><small>FASHIONS · MERCH STUDIO</small></span></a><span>© Dad & Darling Fashions</span><a href="#catalog">Back to products ↑</a></footer>
-  <dialog id="panel" class="panel"><div class="panel-inner"><button class="icon-button panel-close" id="panel-close" aria-label="Close dialog"><svg class="icon"><use href="#i-close"/></svg></button><div id="panel-content"></div></div></dialog>
+  <footer class="footer"><div class="wrap">
+    <a href="#top" class="brand" aria-label="Dad and Darling home">
+        <span class="brand-symbol"><svg aria-hidden="true"><use href="#i-mark"/></svg></span>
+        <span class="brand-name"><strong>Dad & Darling</strong><small>Fashions and merch studio</small></span>
+      </a>
+    <ul><li>Logo personalization</li><li>Bulk orders for teams and events</li><li>Curated gift sets</li></ul>
+    <span>© Dad & Darling Fashions</span>
+  </div></footer>
+  <dialog id="panel" class="panel"><div class="panel-inner"><button class="icon-button panel-close" id="panel-close" aria-label="Close dialog"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button><div id="panel-content"></div></div></dialog>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
