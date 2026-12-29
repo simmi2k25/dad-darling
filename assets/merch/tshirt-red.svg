@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 350">
+        <defs>
+          <linearGradient id="back" x2=".8" y2="1"><stop stop-color="#faf9f5"/><stop offset="1" stop-color="#e8edf4"/></linearGradient>
+          <linearGradient id="cloth" x1="0" y1="0" x2="1" y2=".85"><stop stop-color="#ca6673"/><stop offset=".28" stop-color="#b52b3d"/><stop offset=".58" stop-color="#a52738"/><stop offset=".82" stop-color="#be4454"/><stop offset="1" stop-color="#761c28"/></linearGradient>
+          <linearGradient id="metal"><stop stop-color="#7b1d29"/><stop offset=".17" stop-color="#c45564"/><stop offset=".38" stop-color="#b52b3d"/><stop offset=".75" stop-color="#a72838"/><stop offset="1" stop-color="#761c28"/></linearGradient>
+          <linearGradient id="gold" x2=".8" y2="1"><stop stop-color="#f8df9b"/><stop offset=".34" stop-color="#d5a753"/><stop offset=".57" stop-color="#fae4a4"/><stop offset="1" stop-color="#a47334"/></linearGradient>
+          <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="4" dy="9" stdDeviation="8" flood-color="#263345" flood-opacity=".23"/></filter>
+          <radialGradient id="light"><stop stop-color="#fff" stop-opacity=".72"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+        </defs>
+        <path fill="url(#back)" d="M0 0h480v350H0Z"/><ellipse cx="130" cy="45" rx="260" ry="170" fill="url(#light)"/>
+        <ellipse cx="240" cy="318" rx="133" ry="12" fill="#263345" opacity=".08"/>
+        <g filter="url(#shadow)">
+    <path d="M186 46 Q202 40 214 39 Q240 55 266 39 Q280 40 294 46 L357 78 388 145 340 167 317 125 322 301 Q240 313 158 301 L163 125 140 167 92 145 123 78Z" fill="url(#cloth)" stroke="#771c28" stroke-width="1.5"/>
+    <path d="M214 39 Q239 63 266 39 Q262 68 240 70 Q219 68 214 39Z" fill="#701b26"/>
+    <path d="M211 40 Q239 73 269 40" fill="none" stroke="#c8606e" stroke-width="4"/>
+    <g fill="none" stroke="#7b1d29" opacity=".65" stroke-width="1.5"><path d="M164 124q10 45 3 105M316 125q-10 53-1 102M159 294q81 12 162 0M96 138l44 20M340 158l44-20M181 53q-13 26-18 71M299 53q13 26 18 71"/></g>
+    <path d="M176 131q13 32 7 96l-7 65M298 135q-9 38-3 92l10 63" fill="none" stroke="#c14d5c" stroke-width="3" opacity=".55"/>
+    <g fill="#fff6df" text-anchor="middle"><text x="281" y="105" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="-1">D&amp;D</text><path d="M269 110h24" stroke="#e9b85e" stroke-width="1.8" stroke-linecap="round"/></g></g>
+        </svg>

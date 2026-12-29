@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 350">
+        <defs>
+          <linearGradient id="back" x2=".8" y2="1"><stop stop-color="#faf9f5"/><stop offset="1" stop-color="#f1e9df"/></linearGradient>
+          <linearGradient id="cloth" x1="0" y1="0" x2="1" y2=".85"><stop stop-color="#e4dac8"/><stop offset=".28" stop-color="#d9cbb2"/><stop offset=".58" stop-color="#c5b9a2"/><stop offset=".82" stop-color="#ded1bb"/><stop offset="1" stop-color="#8d8474"/></linearGradient>
+          <linearGradient id="metal"><stop stop-color="#948a79"/><stop offset=".17" stop-color="#e1d5c1"/><stop offset=".38" stop-color="#d9cbb2"/><stop offset=".75" stop-color="#c8bba4"/><stop offset="1" stop-color="#8d8474"/></linearGradient>
+          <linearGradient id="gold" x2=".8" y2="1"><stop stop-color="#f8df9b"/><stop offset=".34" stop-color="#d5a753"/><stop offset=".57" stop-color="#fae4a4"/><stop offset="1" stop-color="#a47334"/></linearGradient>
+          <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="4" dy="9" stdDeviation="8" flood-color="#263345" flood-opacity=".23"/></filter>
+          <radialGradient id="light"><stop stop-color="#fff" stop-opacity=".72"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+        </defs>
+        <path fill="url(#back)" d="M0 0h480v350H0Z"/><ellipse cx="130" cy="45" rx="260" ry="170" fill="url(#light)"/>
+        <ellipse cx="240" cy="318" rx="133" ry="12" fill="#263345" opacity=".08"/>
+        <g filter="url(#shadow)">
+    <path d="M107 210q3-96 78-124 54-19 103 10 48 29 51 100l-20 37-179 9Z" fill="url(#cloth)" stroke="#877e6e" stroke-width="1.5"/>
+    <path d="M107 210q39-18 96-16 72 1 136 2 26 7 45 28 10 11-1 21-34 32-114 32-71-1-135-35Z" fill="url(#cloth)" stroke="#7e7667" stroke-width="2"/>
+    <path d="M125 227q74-7 139 21 58 21 108-5M143 235q69-1 127 20 57 17 94-5" fill="none" stroke="#e5dccb" stroke-width="1.4" opacity=".7"/>
+    <path d="M211 82q-39 25-47 118m49-118q48 37 56 115m-54-116q80 7 112 109" fill="none" stroke="#8f8675" stroke-width="2"/>
+    <ellipse cx="214" cy="80" rx="12" ry="5" fill="#a39886"/>
+    <g fill="#233e60" text-anchor="middle"><text x="210" y="155" font-family="Arial,sans-serif" font-size="23" font-weight="700" letter-spacing="-1">D&amp;D</text><path d="M198 160h24" stroke="#e9b85e" stroke-width="1.8" stroke-linecap="round"/></g></g>
+        </svg>

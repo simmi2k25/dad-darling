@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#122643">
+  <meta name="description" content="Dad & Darling Fashions — personalized apparel, branded merchandise and corporate gift collections.">
+  <title>Dad & Darling — Custom Merchandise Studio</title>
+  <link rel="icon" href="assets/merch-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-mark" viewBox="0 0 48 48"><path d="M5 7h11c10 0 16 7 16 17S26 41 16 41H5V7Zm12 34L36 7h2c5 0 7 3 7 8v15c0 7-3 11-10 11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M20 12H5m6-6-6 6 6 6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2c1 5.5 4.5 9 10 10-5.5 1-9 4.5-10 10-1-5.5-4.5-9-10-10 5.5-1 9-4.5 10-10Z"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="m3 7 9-4 9 4v10l-9 4-9-4V7Zm0 0 9 5 9-5m-9 5v9m-4-16 9 5"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="m3 12 9-9h8v8l-9 10-8-9Z"/><circle cx="16.5" cy="7.5" r="1.5"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><path d="M3 9h18v4H3zm2 4v8h14v-8M12 9v12m0-12C5 9 5 3 8 3c3 0 4 6 4 6Zm0 0c7 0 7-6 4-6-3 0-4 6-4 6Z"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M4 8h16l1 13H3L4 8Zm4 1V6a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  </svg>
+  <div class="announcement"><span class="announcement-dot"></span> Custom branding for businesses, events & gifting <span class="announcement-dot"></span></div>
+  <header class="site-header">
+    <div class="header-inner">
+      <button class="icon-button menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false"><svg class="icon"><use href="#i-menu"/></svg></button>
+      <a href="#top" class="brand" aria-label="Dad and Darling home">
+        <span class="brand-symbol"><svg><use href="#i-mark"/></svg></span>
+        <span class="brand-name"><strong>Dad & Darling</strong><small>FASHIONS · MERCH STUDIO</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="active" href="#catalog">Products</a>
+        <a href="#catalog" data-category="Gift sets">Gift sets</a>
+        <a href="#gallery">Branding gallery</a>
+        <a href="#process">How it works</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button search-toggle" data-open="search" aria-label="Search products"><svg class="icon"><use href="#i-search"/></svg></button>
+        <button class="icon-button quote-bag" data-open="quote" aria-label="Quote bag"><svg class="icon"><use href="#i-bag"/></svg><span id="quote-count">0</span></button>
+        <button class="header-cta" data-open="quote">Get a quote <svg class="icon"><use href="#i-up"/></svg></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="#catalog">Products</a><a href="#catalog" data-category="Gift sets">Gift sets</a><a href="#gallery">Branding gallery</a><a href="#process">How it works</a><button data-open="quote">Get a quote</button>
+    </nav>
+  </header>
+  <main id="top">
+    <section class="hero" aria-label="Custom merchandise studio">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="line"></span> CUSTOM MERCHANDISE STUDIO</div>
+        <h1>Your brand,<br><em>beautifully made.</em></h1>
+        <p>Personalized apparel, branded accessories and curated gift sets for businesses and special occasions.</p>
+        <div class="hero-actions">
+          <a class="gold-button" href="#catalog">Explore products <svg class="icon"><use href="#i-right"/></svg></a>
+          <button class="ghost-button" data-open="quote">Build a quote <svg class="icon"><use href="#i-up"/></svg></button>
+        </div>
+      </div>
+      <div class="hero-stage">
+        <div class="stage-rings" aria-hidden="true"></div>
+        <div class="stage-photo stage-main"><img id="stage-main" src="assets/projects/coastal-kit.webp" alt="Coastal Leads branded tote, drinkware and stationery collection"></div>
+        <div class="stage-photo stage-secondary"><img id="stage-secondary" src="assets/projects/travel-kit.webp" alt="Al Thuraia branded apparel and accessories collection"></div>
+        <div class="stage-bottom">
+          <span class="stage-label"><svg class="icon"><use href="#i-spark"/></svg> BRANDING GALLERY</span>
+          <div class="stage-controls">
+            <span id="stage-index">01 / 03</span>
+            <button class="stage-arrow" id="stage-prev" aria-label="Previous featured projects"><svg class="icon"><use href="#i-left"/></svg></button>
+            <button class="stage-arrow" id="stage-next" aria-label="Next featured projects"><svg class="icon"><use href="#i-right"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="benefits" aria-label="Studio services">
+      <div class="benefit"><span class="benefit-icon"><svg class="icon"><use href="#i-tag"/></svg></span><span><strong>Logo personalization</strong><small>Make every item yours</small></span></div>
+      <div class="benefit"><span class="benefit-icon"><svg class="icon"><use href="#i-box"/></svg></span><span><strong>Bulk order support</strong><small>For teams and events</small></span></div>
+      <div class="benefit"><span class="benefit-icon"><svg class="icon"><use href="#i-gift"/></svg></span><span><strong>Curated gifting</strong><small>Thoughtful branded sets</small></span></div>
+    </div>
+    <section class="catalog section-wrap" id="catalog">
+      <div class="section-head">
+        <div><div class="eyebrow light-eyebrow"><span class="line"></span> THE COLLECTION</div><h2>Shop merchandise<span>.</span></h2><p>Choose a product to personalize with your brand.</p></div>
+        <div class="filters" id="filters" role="group" aria-label="Product categories"></div>
+      </div>
+      <div class="product-grid" id="product-grid"></div>
+      <div class="catalog-bottom"><button class="outline-button" id="show-more">View all products <svg class="icon"><use href="#i-right"/></svg></button></div>
+    </section>
+    <section class="gallery section-wrap" id="gallery">
+      <div class="section-head gallery-head">
+        <div><div class="eyebrow light-eyebrow"><span class="line"></span> BRANDING GALLERY</div><h2>Ideas in action<span>.</span></h2><p>Explore the possibilities across apparel, accessories and gift collections.</p></div>
+        <button class="outline-button" id="gallery-more">View all projects <svg class="icon"><use href="#i-right"/></svg></button>
+      </div>
+      <div class="project-grid" id="project-grid"></div>
+    </section>
+    <section class="process section-wrap" id="process">
+      <div class="section-head"><div><div class="eyebrow"><span class="line"></span> THE PROCESS</div><h2>How it works<span>.</span></h2></div></div>
+      <div class="steps">
+        <div class="step"><span>01</span><h3>Choose your products</h3><p>Browse the collection and select the items you want to customize.</p></div>
+        <div class="step"><span>02</span><h3>Add your details</h3><p>Choose colors, quantities and the branding you have in mind.</p></div>
+        <div class="step"><span>03</span><h3>Prepare your quote</h3><p>Download your request with all the details ready to share with your supplier.</p></div>
+      </div>
+      <button class="gold-button" data-open="quote">Build a quote <svg class="icon"><use href="#i-right"/></svg></button>
+    </section>
+  </main>
+  <footer class="footer"><a class="brand" href="#top"><span class="brand-symbol"><svg><use href="#i-mark"/></svg></span><span class="brand-name"><strong>Dad & Darling</strong><small>FASHIONS · MERCH STUDIO</small></span></a><span>© Dad & Darling Fashions</span><a href="#catalog">Back to products ↑</a></footer>
+  <dialog id="panel" class="panel"><div class="panel-inner"><button class="icon-button panel-close" id="panel-close" aria-label="Close dialog"><svg class="icon"><use href="#i-close"/></svg></button><div id="panel-content"></div></div></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

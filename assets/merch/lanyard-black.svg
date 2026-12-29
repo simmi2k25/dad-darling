@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 350">
+        <defs>
+          <linearGradient id="back" x2=".8" y2="1"><stop stop-color="#faf9f5"/><stop offset="1" stop-color="#ece8e0"/></linearGradient>
+          <linearGradient id="cloth" x1="0" y1="0" x2="1" y2=".85"><stop stop-color="#656870"/><stop offset=".28" stop-color="#292d39"/><stop offset=".58" stop-color="#252934"/><stop offset=".82" stop-color="#434651"/><stop offset="1" stop-color="#1b1d25"/></linearGradient>
+          <linearGradient id="metal"><stop stop-color="#1c1f27"/><stop offset=".17" stop-color="#545761"/><stop offset=".38" stop-color="#292d39"/><stop offset=".75" stop-color="#262934"/><stop offset="1" stop-color="#1b1d25"/></linearGradient>
+          <linearGradient id="gold" x2=".8" y2="1"><stop stop-color="#f8df9b"/><stop offset=".34" stop-color="#d5a753"/><stop offset=".57" stop-color="#fae4a4"/><stop offset="1" stop-color="#a47334"/></linearGradient>
+          <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="4" dy="9" stdDeviation="8" flood-color="#263345" flood-opacity=".23"/></filter>
+          <radialGradient id="light"><stop stop-color="#fff" stop-opacity=".72"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+        </defs>
+        <path fill="url(#back)" d="M0 0h480v350H0Z"/><ellipse cx="130" cy="45" rx="260" ry="170" fill="url(#light)"/>
+        <ellipse cx="240" cy="318" rx="133" ry="12" fill="#263345" opacity=".08"/>
+        <g filter="url(#shadow)" transform="rotate(-12 240 175)">
+    <path d="M235 237q-56-65-63-135-8-66 53-75 64-10 81 50 18 65-44 151l-21 25Z" fill="url(#cloth)" stroke="#191b22" stroke-width="2"/>
+    <path d="M234 211q-37-52-45-112-7-53 36-61 48-7 61 42 17 52-40 133Z" fill="#e9e2d5"/>
+    <path d="M244 231q-14-38-24-62" stroke="#656870" stroke-width="2" fill="none"/>
+    <rect x="222" y="229" width="38" height="20" rx="4" fill="#181a21"/>
+    <path d="M241 249v17" stroke="#b79b68" stroke-width="5"/>
+    <path d="M233 265q-8 19 0 30 8 9 16 0 8-11 0-30Z" fill="none" stroke="#b89a66" stroke-width="4"/>
+    <g transform="translate(165 122) rotate(66)"><g fill="#fff6df" text-anchor="middle"><text x="0" y="0" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="-1">D&amp;D</text><path d="M-12 5h24" stroke="#e9b85e" stroke-width="1.8" stroke-linecap="round"/></g></g></g>
+        </svg>
